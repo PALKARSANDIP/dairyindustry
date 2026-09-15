@@ -22,7 +22,7 @@ const navLinks = [
     sub: [
       { label: 'Why Exhibit?', href: '/exhibitors/why-exhibit' },
       { label: 'Exhibitors Profile', href: '/exhibitors/profile' },
-      { label: 'Exhibitors Registration', href: 'https://exporegistration.in/expo-visitor.aspx', external: true },
+      { label: 'Exhibitors Registration', href: 'https://forms.gle/bRgtBAzMVgm38z3u9', external: true },
       { label: 'Downloads', href: '/downloads' },
     ],
   },

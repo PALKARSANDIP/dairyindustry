@@ -743,7 +743,7 @@ export default async function ArticlePage({ params }) {
                   <h3 className="cta-title">India's Premier<br />Dairy Exhibition</h3>
                   <p className="cta-subtitle">5–7 December 2026, Pune. Connect with industry leaders and innovators.</p>
                   <a
-                    href="https://exporegistration.in/expo-visitor.aspx"
+                    href="https://forms.gle/bRgtBAzMVgm38z3u9"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="cta-btn-primary"

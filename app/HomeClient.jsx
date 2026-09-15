@@ -292,7 +292,7 @@ export default function HomeClient() {
 
           {/* CTA buttons */}
           <div className="h-cta-row h-fadeup-5">
-            <a href="https://exporegistration.in/expo-visitor.aspx" target="_blank" rel="noopener noreferrer" className="h-cta-primary">
+            <a href="https://forms.gle/bRgtBAzMVgm38z3u9" target="_blank" rel="noopener noreferrer" className="h-cta-primary">
               <span className="h-cta-sub">Exhibitor</span>
               <span className="h-cta-main">Book Your Space</span>
             </a>
@@ -346,7 +346,7 @@ export default function HomeClient() {
             <p style={{ color: 'rgba(255,255,255,0.65)', marginTop: 6, fontSize: 15, fontFamily: 'Oswald, sans-serif' }}>Limited stalls available for exhibitors</p>
           </div>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-            <a href="https://forms.gle/RGFDZnbF59sd8tae6" target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ padding: '13px 28px', borderRadius: 999, fontSize: 15, gap: 8, textDecoration: 'none' }}>
+            <a href="https://forms.gle/bRgtBAzMVgm38z3u9" target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ padding: '13px 28px', borderRadius: 999, fontSize: 15, gap: 8, textDecoration: 'none' }}>
               Exhibitor Registration <ArrowRight size={15} />
             </a>
             <a href="https://exporegistration.in/expo-visitor.aspx" target="_blank" rel="noopener noreferrer" style={{ background: 'rgba(255,255,255,0.1)', border: '2px solid rgba(255,255,255,0.35)', color: 'white', padding: '13px 28px', borderRadius: 999, fontSize: 15, fontFamily: 'Oswald, sans-serif', fontWeight: 700, display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}>
@@ -425,7 +425,7 @@ export default function HomeClient() {
                 </div>
               ))}
               <div style={{ display: 'flex', gap: 12, marginTop: 12, flexWrap: 'wrap' }}>
-                <a href="https://exporegistration.in/expo-visitor.aspx" target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ padding: '14px 28px', borderRadius: 999, fontSize: 15, gap: 8, textDecoration: 'none' }}>
+                <a href="https://forms.gle/bRgtBAzMVgm38z3u9" target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ padding: '14px 28px', borderRadius: 999, fontSize: 15, gap: 8, textDecoration: 'none' }}>
                   Book Your Space <ArrowRight size={15} />
                 </a>
                 <Link href="https://forms.gle/RGFDZnbF59sd8tae6" className="btn-blue" style={{ padding: '14px 28px', borderRadius: 999, fontSize: 15, textDecoration: 'none' }}>
@@ -503,7 +503,7 @@ export default function HomeClient() {
             Join 15,000+ professionals and 150+ leading exhibitors at India's most impactful Dairy Machinery Expo.
           </p>
           <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a href="https://exporegistration.in/expo-visitor.aspx" target="_blank" rel="noopener noreferrer" style={{ background: '#fff', color: '#c0562a', padding: '16px 40px', borderRadius: 999, fontSize: 16, fontFamily: 'Oswald, sans-serif', fontWeight: 700, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 8, boxShadow: '0 8px 30px rgba(0,0,0,0.2)', letterSpacing: '0.05em' }}>
+            <a href="https://forms.gle/bRgtBAzMVgm38z3u9" target="_blank" rel="noopener noreferrer" style={{ background: '#fff', color: '#c0562a', padding: '16px 40px', borderRadius: 999, fontSize: 16, fontFamily: 'Oswald, sans-serif', fontWeight: 700, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 8, boxShadow: '0 8px 30px rgba(0,0,0,0.2)', letterSpacing: '0.05em' }}>
               Book Your Stall Now <ArrowRight size={18} />
             </a>
             <a href="https://exporegistration.in/expo-visitor.aspx" target="_blank" rel="noopener noreferrer" style={{ background: 'rgba(255,255,255,0.15)', border: '2px solid rgba(255,255,255,0.6)', color: 'white', padding: '16px 40px', borderRadius: 999, fontSize: 16, fontFamily: 'Oswald, sans-serif', fontWeight: 700, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', letterSpacing: '0.05em' }}>

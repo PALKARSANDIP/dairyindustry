@@ -85,7 +85,7 @@ export default function ExhibitorsProfilePage() {
           13<sup style={{ fontSize: '0.65em' }}>th</sup> Biggest Platform for showcasing the complete Dairy, Bakery, Feed and Food Processing Solutions
         </p>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <a href="https://forms.gle/RGFDZnbF59sd8tae6" target="_blank" rel="noopener noreferrer"
+          <a href="https://forms.gle/bRgtBAzMVgm38z3u9" target="_blank" rel="noopener noreferrer"
             style={{ background: '#F5C842', color: '#1A3A5C', padding: '13px 28px', borderRadius: 999, fontFamily: 'Oswald, sans-serif', fontWeight: 700, fontSize: 16, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 8 }}>
             Exhibitor Registration <ExternalLink size={16} />
           </a>
