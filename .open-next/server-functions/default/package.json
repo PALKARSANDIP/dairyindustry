@@ -1,0 +1,35 @@
+{
+  "name": "godwa-expo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "opennextjs-cloudflare preview",
+    "cf:deploy": "opennextjs-cloudflare deploy",
+    "cf:typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@sanity/image-url": "1.1.0",
+    "@sanity/structure": "^2.36.2",
+    "lucide-react": "0.400.0",
+    "next": "^15.5.29",
+    "next-sanity": "^9.4.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sanity": "^3.99.0"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "latest",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.40",
+    "tailwindcss": "3.4.6",
+    "wrangler": "latest"
+  },
+  "overrides": {
+    "isomorphic-dompurify": "2.16.0"
+  }
+}
